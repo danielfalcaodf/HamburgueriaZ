@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgBanner"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="@string/banner_descricao"
+            android:scaleType="centerCrop"
+            android:src="@drawable/hamburgueria_logo" />
+
+        <TextView
+            android:id="@+id/txtTitulo"
+            style="@style/EstiloTexto"
+            android:text="@string/faca_seu_pedido" />
+
+        <EditText
+            android:id="@+id/edtNomeCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_nome_cliente"
+            android:inputType="textPersonName"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/txtAdicionais"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/adicionais"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/chkQueijo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/opcao_queijo" />
+
+        <CheckBox
+            android:id="@+id/chkBacon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/opcao_bacon" />
+
+        <CheckBox
+            android:id="@+id/chkOnionRings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/opcao_onion_rings" />
+
+        <TextView
+            android:id="@+id/txtQuantidadeTitulo"
+            style="@style/EstiloTexto"
+            android:text="@string/quantidade" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnDiminuir"
+                android:layout_width="73dp"
+                android:layout_height="48dp"
+                android:text="-" />
+
+            <TextView
+                android:id="@+id/txtQuantidadeValor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:text="1"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnAumentar"
+                android:layout_width="74dp"
+                android:layout_height="48dp"
+                android:text="+" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtResumoTitulo"
+            style="@style/EstiloTexto"
+            android:text="@string/resumo_do_pedido" />
+
+        <TextView
+            android:id="@+id/txtTotalPedido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="@string/total_padrao" />
+
+        <Button
+            android:id="@+id/btnEnviarPedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/enviar_pedido" />
+
+    </LinearLayout>
+
+</ScrollView>
